@@ -1,4 +1,6 @@
 # Human–Tree Emotional Narrative AI
+Working Link
+https://akshatsao-emotion-tree-app-umt93e.streamlit.app/
 
 Human–Tree Emotional Narrative AI is an interactive application where a tree narrates its lived experience to a human listener. The system interprets simulated tree physiology, infers a tree emotion, maps it to a human emotional mirror, generates a personalized narrative with Gemini, and voices it through Edge Text-to-Speech in a Streamlit interface.
 
